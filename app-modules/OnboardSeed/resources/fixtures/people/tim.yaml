@@ -1,0 +1,7 @@
+name: Tim Cook
+company: apple
+custom_fields:
+  emails:
+    - tim@apple.com
+  phone_number: 555-987-6543
+  job_title: CEO
